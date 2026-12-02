@@ -89,7 +89,7 @@ gpg --edit-key (fingerprint) trust 5
 ### GPG sign git commits
 
 ```sh
-git config --global user.signingKey "3B256A207B42CBF6"
+git config --global user.signingKey "171A3C1A4FE8065B2DC942918257EBA7235DA28B"
 git config --global commit.gpgsign true
 git config --global gpg.program $(which gpg)
 ```
